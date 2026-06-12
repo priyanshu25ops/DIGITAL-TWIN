@@ -1,0 +1,19 @@
+{
+  "name": "smart-agriculture-system",
+  "version": "1.0.0",
+  "description": "Smart Agriculture monorepo with Edge, Fog, Cloud, 5G Network Simulator, and Next.js Dashboard",
+  "scripts": {
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "edge:sim": "cd edge && python virtual_edge.py",
+    "fog:start": "cd fog && npm run dev",
+    "fog:vision": "cd fog && python vision/service.py",
+    "netsim:start": "cd network_simulator && python sim.py",
+    "cloud:start": "cd cloud && npm run dev",
+    "cloud:ml": "cd cloud && python ml/ml_service.py",
+    "dash:start": "cd dashboard && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
